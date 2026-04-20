@@ -61,7 +61,7 @@ const About = () => {
                 { label: 'Current Role', value: 'Software Engineer @ In Time Tec' },
                 { label: 'Education', value: 'B.Tech CS (GPA: 9.37/10)' },
                 { label: 'Specialization', value: 'Microservices & Backend Systems' },
-                { label: 'Frameworks', value: 'Spring Boot, Ring Queue' },
+                { label: 'Frameworks', value: 'Spring Boot, Collection Framework' },
                 { label: 'Contact', value: 'abhishekgoyal5855@gmail.com' },
               ].map((fact, i) => (
                 <div key={i} className="border-b border-dark-700 pb-3">
